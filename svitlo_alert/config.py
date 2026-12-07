@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 KYIV = ZoneInfo("Europe/Kyiv")
 
 # За скільки хвилин до зміни зони можна попереджати.
-LEAD_OPTIONS = (5, 10, 15, 30, 60)
+LEAD_OPTIONS = (5, 10, 15, 30, 60, 90)
 
 
 @dataclass(frozen=True)
